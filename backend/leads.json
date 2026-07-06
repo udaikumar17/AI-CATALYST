@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1783342031775",
+    "name": "English Test",
+    "phone": "+15551234567",
+    "interest": "AI Customer Support Agent",
+    "language": "en-US",
+    "status": "Declined",
+    "createdAt": "2026-07-06T12:47:11.775Z",
+    "duration": 2
+  },
+  {
+    "id": "1783342290540",
+    "name": "test",
+    "phone": "54678864678",
+    "interest": "E-Commerce Voice Bot",
+    "language": "en-US",
+    "status": "Completed",
+    "createdAt": "2026-07-06T12:51:30.540Z",
+    "duration": 51
+  },
+  {
+    "id": "1783342787028",
+    "name": "Test",
+    "phone": "8555833977",
+    "interest": "AI Customer Support Agent",
+    "language": "en-US",
+    "status": "Completed",
+    "createdAt": "2026-07-06T12:59:47.028Z",
+    "duration": 92
+  },
+  {
+    "id": "1783343137482",
+    "name": "Just for testing",
+    "phone": "8555833977",
+    "interest": "E-Commerce Voice Bot",
+    "language": "en-US",
+    "status": "Completed",
+    "createdAt": "2026-07-06T13:05:37.482Z",
+    "duration": 70
+  },
+  {
+    "id": "1783343289249",
+    "name": "decline",
+    "phone": "8555833977",
+    "interest": "E-Commerce Voice Bot",
+    "language": "hi-IN",
+    "status": "Declined",
+    "createdAt": "2026-07-06T13:08:09.249Z",
+    "duration": 0
+  },
+  {
+    "id": "1783343371760",
+    "name": "partially",
+    "phone": "7557784876",
+    "interest": "E-Commerce Voice Bot",
+    "language": "fr-FR",
+    "status": "Partially Completed",
+    "createdAt": "2026-07-06T13:09:31.760Z",
+    "duration": 20
+  },
+  {
+    "id": "1783347862204",
+    "name": "udai",
+    "phone": "8555833977",
+    "interest": "AI Customer Support Agent",
+    "language": "en-US",
+    "status": "Completed",
+    "createdAt": "2026-07-06T14:24:22.205Z",
+    "duration": 46
+  },
+  {
+    "id": "1783348342846",
+    "name": "Udai",
+    "phone": "8555833977",
+    "interest": "AI Customer Support Agent",
+    "language": "en-US",
+    "status": "Completed",
+    "createdAt": "2026-07-06T14:32:22.847Z",
+    "duration": 59
+  }
+]
